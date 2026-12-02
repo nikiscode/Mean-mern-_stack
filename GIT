@@ -1,0 +1,26 @@
+##VERSION CONTROL
+What is version control?
+Version control is a system for recording and managing changes to files over time.
+Consider a student developing a project over three weeks:
+Day 1: Creates the first working version.
+Day 5: Adds login functionality.
+Day 10: Introduces a bug.
+Day 12: Fixes the bug.
+Day 15: Adds a new feature.
+Git helps track changes, record meaningful versions and compare earlier and current work.
+
+##GIT
+Git is a distributed version control system. It records the history of a project's changes in a repository.
+Git helps developers:
+Track file modifications.
+Save snapshots of work.
+Compare changes.
+Create branches for separate tasks.
+Merge changes.
+Collaborate with other developers.
+A Git repository can exist entirely on a local computer. An online hosting service is not required for basic local version control.
+
+##GITHUB
+GitHub is an online platform for hosting Git repositories and collaborating on software projects.
+Git and GitHub are not the same thing.
+
