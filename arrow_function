@@ -1,0 +1,3 @@
+Arrow functions were introduced in ECMAScript 2015 (ES6).
+They provide a shorter syntax for writing function expressions.
+They are widely used in modern JavaScript, especially in React development.
