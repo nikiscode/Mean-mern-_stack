@@ -1,0 +1,10 @@
+NPM commonly refers to the Node Package Manager ecosystem and its command-line tool. It is used to install packages, manage project dependencies and run project scripts.
+A package is reusable software that can be included in an application.
+Examples include packages for:
+Creating web servers.
+Validating input.
+Working with dates.
+Testing applications.
+Formatting code.
+Connecting to databases.
+NPM is distributed with standard Node.js installations.
