@@ -1,0 +1,4 @@
+A REST API (Representational State Transfer Application Programming Interface) is an architectural style that allows different software applications to communicate with each other over the internet
+Statelessness: The server does not remember anything about past requests. Every single request must contain all the information needed to complete it (like security tokens), completely independent of what happened before. 
+Client-Server Separation: The client handles how things look (the user interface) and the server handles the data. They can be updated, changed, or coded in completely different programming languages without breaking each other
+Cacheability: Responses can be marked as cacheable, allowing clients to save copies of the data locally so they don't have to keep asking the server for the exact same information over and over
