@@ -14,3 +14,15 @@ Node.js + Express.js
 Backend – Handles requests
 MongoDB
 Database – Stores information
+
+Node.js is a JavaScript runtime that allows developers to execute JavaScript outside a web browser.
+NPM downloads the package and its required dependencies into the project.
+For example, we can use Node.js to:
+Create web servers.
+Develop REST APIs.
+Read and write files.
+Connect to databases.
+Run development tools.
+Execute JavaScript programs from a terminal.
+A JavaScript program can run in a browser, while a Node.js program can run in a terminal or on a server.
+
